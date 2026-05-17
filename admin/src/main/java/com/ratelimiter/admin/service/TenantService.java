@@ -1,9 +1,9 @@
 package com.ratelimiter.admin.service;
 
-import com.ratelimiter.admin.dto.TenantRequest;
-import com.ratelimiter.admin.dto.TenantResponse;
-import com.ratelimiter.admin.entity.TenantEntity;
-import com.ratelimiter.admin.repository.TenantRepository;
+import com.ratelimiter.common.dto.TenantRequest;
+import com.ratelimiter.common.dto.TenantResponse;
+import com.ratelimiter.persistence.entity.TenantEntity;
+import com.ratelimiter.persistence.repository.TenantRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;

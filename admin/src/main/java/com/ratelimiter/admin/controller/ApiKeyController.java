@@ -1,8 +1,8 @@
 package com.ratelimiter.admin.controller;
 
-import com.ratelimiter.admin.dto.ApiKeyRequest;
-import com.ratelimiter.admin.dto.ApiKeyResponse;
 import com.ratelimiter.admin.service.ApiKeyService;
+import com.ratelimiter.common.dto.ApiKeyRequest;
+import com.ratelimiter.common.dto.ApiKeyResponse;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
