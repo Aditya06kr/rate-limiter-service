@@ -1,8 +1,8 @@
 package com.ratelimiter.admin.controller;
 
-import com.ratelimiter.admin.dto.TenantRequest;
-import com.ratelimiter.admin.dto.TenantResponse;
 import com.ratelimiter.admin.service.TenantService;
+import com.ratelimiter.common.dto.TenantRequest;
+import com.ratelimiter.common.dto.TenantResponse;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;

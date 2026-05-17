@@ -1,17 +1,16 @@
 package com.ratelimiter.admin.service;
 
-import com.ratelimiter.admin.dto.PolicyRequest;
-import com.ratelimiter.admin.dto.PolicyResponse;
-import com.ratelimiter.admin.entity.PolicyEntity;
-import com.ratelimiter.admin.repository.PolicyRepository;
-import com.ratelimiter.admin.repository.TenantRepository;
+import com.ratelimiter.common.dto.PolicyRequest;
+import com.ratelimiter.common.dto.PolicyResponse;
+import com.ratelimiter.persistence.entity.PolicyEntity;
+import com.ratelimiter.persistence.repository.PolicyRepository;
+import com.ratelimiter.persistence.repository.TenantRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
 import java.util.List;
 import java.util.UUID;
-import java.util.stream.Collectors;
 
 @Service
 @RequiredArgsConstructor

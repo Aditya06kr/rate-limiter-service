@@ -2,12 +2,13 @@ package com.ratelimiter.domain.model;
 
 import lombok.Builder;
 import lombok.Value;
+import java.util.UUID;
 
 @Value
 @Builder
 public class Policy {
   String    id;
-  String    tenantId;
+  UUID tenantId;
   String    endpoint;
   Algorithm algorithm;
   long      maxRequests;

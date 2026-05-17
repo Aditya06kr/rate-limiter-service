@@ -1,12 +1,12 @@
 package com.ratelimiter.admin.service;
 
-import com.ratelimiter.admin.dto.ApiKeyRequest;
-import com.ratelimiter.admin.dto.ApiKeyResponse;
-import com.ratelimiter.admin.entity.ApiKeyEntity;
-import com.ratelimiter.admin.repository.ApiKeyRepository;
-import com.ratelimiter.admin.repository.TenantRepository;
+import com.ratelimiter.common.dto.ApiKeyRequest;
+import com.ratelimiter.common.dto.ApiKeyResponse;
+import com.ratelimiter.persistence.entity.ApiKeyEntity;
+import com.ratelimiter.persistence.repository.ApiKeyRepository;
+import com.ratelimiter.persistence.repository.TenantRepository;
+import com.ratelimiter.security.ApiKeyHashingService;
 import lombok.RequiredArgsConstructor;
-import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -18,7 +18,7 @@ public class ApiKeyService {
 
   private final ApiKeyRepository apiKeyRepository;
   private final TenantRepository tenantRepository;
-  private final BCryptPasswordEncoder passwordEncoder;
+  private final ApiKeyHashingService apiKeyHashingService;
 
   @Transactional
   public ApiKeyResponse generate(ApiKeyRequest request) {
@@ -32,7 +32,7 @@ public class ApiKeyService {
     ApiKeyEntity entity = new ApiKeyEntity();
     entity.setTenantId(request.getTenantId());
     entity.setName(request.getName());
-    entity.setKeyHash(passwordEncoder.encode(rawKey));
+    entity.setKeyHash(apiKeyHashingService.hash(rawKey));  // ← goes through the service
     entity.setActive(true);
     entity.setExpiresAt(request.getExpiresAt());
     apiKeyRepository.save(entity);

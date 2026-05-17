@@ -1,4 +1,4 @@
-package com.ratelimiter.admin.exception;
+package com.ratelimiter.common.exception;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ProblemDetail;

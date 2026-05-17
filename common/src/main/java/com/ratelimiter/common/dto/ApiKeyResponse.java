@@ -1,4 +1,4 @@
-package com.ratelimiter.admin.dto;
+package com.ratelimiter.common.dto;
 
 import lombok.Builder;
 import lombok.Data;
@@ -7,15 +7,13 @@ import java.util.UUID;
 
 @Data
 @Builder
-public class PolicyResponse {
+public class ApiKeyResponse {
   private UUID id;
   private UUID tenantId;
-  private String endpoint;
-  private String algorithm;
-  private Integer maxRequests;
-  private Long windowSizeMs;
+  private String name;
+  private String rawKey;
   private Boolean active;
+  private Instant expiresAt;
   private Instant createdAt;
   private Instant updatedAt;
-  private Long version;
 }

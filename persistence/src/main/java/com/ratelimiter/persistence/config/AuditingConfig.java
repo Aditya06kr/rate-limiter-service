@@ -1,4 +1,4 @@
-package com.ratelimiter.admin.config;
+package com.ratelimiter.persistence.config;
 
 import org.springframework.context.annotation.Configuration;
 import org.springframework.data.jpa.repository.config.EnableJpaAuditing;

@@ -1,4 +1,4 @@
-package com.ratelimiter.admin.config;
+package com.ratelimiter.security;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

@@ -1,4 +1,4 @@
-package com.ratelimiter.admin.entity;
+package com.ratelimiter.persistence.entity;
 
 import com.fasterxml.uuid.Generators;
 import jakarta.persistence.*;

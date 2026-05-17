@@ -1,6 +1,6 @@
-package com.ratelimiter.admin.repository;
+package com.ratelimiter.persistence.repository;
 
-import com.ratelimiter.admin.entity.PlanEntity;
+import com.ratelimiter.persistence.entity.PlanEntity;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

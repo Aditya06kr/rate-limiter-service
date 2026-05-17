@@ -1,8 +1,8 @@
 package com.ratelimiter.admin.controller;
 
-import com.ratelimiter.admin.dto.PolicyRequest;
-import com.ratelimiter.admin.dto.PolicyResponse;
 import com.ratelimiter.admin.service.PolicyService;
+import com.ratelimiter.common.dto.PolicyRequest;
+import com.ratelimiter.common.dto.PolicyResponse;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
